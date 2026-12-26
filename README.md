@@ -4,6 +4,11 @@ Press **F9** or **Alt+Z** in Windows Terminal to copy everything the last comman
 
 It works in cmd, Windows PowerShell 5.1 and PowerShell 7. You need Windows Terminal 1.21 or newer.
 
+
+
+https://github.com/user-attachments/assets/b550d922-9ca8-4afe-81d3-7789cd6b2c8d
+
+
 It does not add the keys to other terminals, such as the one built into VS Code. VS Code has its own command for this, **Terminal: Copy Last Command Output**, which you can bind to a key.
 
 ## Install
@@ -40,7 +45,3 @@ The marks are standard [shell integration](https://learn.microsoft.com/windows/t
 ## Uninstall
 
 Double-click `uninstall.cmd`, then reopen Windows Terminal. It removes the shortcut, the profile block and the `PROMPT` marks, and keeps your other settings. The `.bak` files stay, and so does the execution policy if you changed it.
-
-## About
-
-Built with AI help. Released under the [MIT license](LICENSE).
