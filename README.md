@@ -4,6 +4,8 @@ Press **F9** or **Alt+Z** in Windows Terminal to copy everything the last comman
 
 It works in cmd, Windows PowerShell 5.1 and PowerShell 7. You need Windows Terminal 1.21 or newer.
 
+It does not add the keys to other terminals, such as the one built into VS Code. VS Code has its own command for this, **Terminal: Copy Last Command Output**, which you can bind to a key.
+
 ## Install
 
 1. Download this repo (**Code > Download ZIP**) and extract it.
